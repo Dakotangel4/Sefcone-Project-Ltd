@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "T1TXy2U9QNukl8lOzr9Jy"
+uri = "file://artifacts/sefcone/public/images/hero-bg.png"
+type = "image"
+title = "Hero background CCTV installation"
+
+[[generated]]
+id = "52QMP2OMwcW3MW4RW-6z7"
+uri = "file://artifacts/sefcone/public/images/services-sales.png"
+type = "image"
+title = "Services Camera Sales display"
+
+[[generated]]
+id = "UF5MMAnjgqz0pWrVNjSsG"
+uri = "file://artifacts/sefcone/public/images/services-install.png"
+type = "image"
+title = "Services CCTV Installation indoor"
+
+[[generated]]
+id = "OR38gY7VbVtUIyfsa26dv"
+uri = "file://artifacts/sefcone/public/images/services-solutions.png"
+type = "image"
+title = "Services Security Solutions team"
+
+[[generated]]
+id = "LI0bgkoWYlzGWHofH8laZ"
+uri = "file://artifacts/sefcone/public/images/about-control-room.png"
+type = "image"
+title = "About page control room"
+
+[[generated]]
+id = "vCb1p7e23zeUsW-2pRBJ2"
+uri = "file://artifacts/sefcone/public/images/contact-professional.png"
+type = "image"
+title = "Contact page professional smiling"
